@@ -1,0 +1,523 @@
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T10:24:51.342Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T10:24:51.343Z"}
+{"level":"info","message":"GET / → 404 (9ms)","timestamp":"2026-03-07T10:25:10.015Z"}
+{"level":"info","message":"GET /favicon.ico → 404 (1ms)","timestamp":"2026-03-07T10:25:10.094Z"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json → 404 (1ms)","timestamp":"2026-03-07T10:25:13.768Z"}
+{"level":"info","message":"GET / → 404 (1ms)","timestamp":"2026-03-07T10:31:39.811Z"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json → 404 (1ms)","timestamp":"2026-03-07T10:31:39.871Z"}
+{"level":"info","message":"GET / → 404 (1ms)","timestamp":"2026-03-07T10:31:40.463Z"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json → 404 (1ms)","timestamp":"2026-03-07T10:31:40.519Z"}
+{"level":"info","message":"GET / → 404 (1ms)","timestamp":"2026-03-07T10:31:40.681Z"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json → 404 (1ms)","timestamp":"2026-03-07T10:31:40.732Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T10:33:11.360Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T10:33:11.361Z"}
+{"level":"info","message":"GET / → 404 (5ms)","timestamp":"2026-03-07T10:33:14.771Z"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json → 404 (2ms)","timestamp":"2026-03-07T10:33:14.828Z"}
+{"level":"info","message":"GET / → 404 (1ms)","timestamp":"2026-03-07T10:33:15.957Z"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json → 404 (1ms)","timestamp":"2026-03-07T10:33:16.013Z"}
+{"level":"info","message":"GET / → 404 (1ms)","timestamp":"2026-03-07T10:33:16.651Z"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json → 404 (1ms)","timestamp":"2026-03-07T10:33:16.709Z"}
+{"level":"info","message":"GET / → 404 (1ms)","timestamp":"2026-03-07T10:33:16.864Z"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json → 404 (0ms)","timestamp":"2026-03-07T10:33:16.915Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T10:36:22.497Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T10:36:22.498Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T10:39:26.561Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T10:39:26.562Z"}
+{"level":"info","message":"GET / → 404 (6ms)","timestamp":"2026-03-07T10:39:33.286Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T10:44:44.964Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T10:44:44.965Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T10:45:07.553Z"}
+{"level":"info","message":"GET / → 200 (240ms)","timestamp":"2026-03-07T10:45:07.781Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:45:37.055Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:45:37.057Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:45:37.277Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:45:37.280Z"}
+{"level":"info","message":"GET /api/prices/analysis → 500 (225ms)","timestamp":"2026-03-07T10:45:37.281Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:45:37.288Z"}
+{"level":"info","message":"GET / → 200 (261ms)","timestamp":"2026-03-07T10:45:37.316Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:45:37.323Z"}
+{"level":"info","message":"GET / → 200 (4ms)","timestamp":"2026-03-07T10:45:37.325Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:45:37.539Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:45:37.540Z"}
+{"level":"info","message":"GET /api/prices/analysis → 500 (255ms)","timestamp":"2026-03-07T10:45:37.543Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:03.693Z"}
+{"level":"info","message":"GET / → 304 (4ms)","timestamp":"2026-03-07T10:48:03.695Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:03.696Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:03.703Z"}
+{"level":"info","message":"GET / → 304 (3ms)","timestamp":"2026-03-07T10:48:03.704Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:03.860Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:03.861Z"}
+{"level":"info","message":"GET /api/prices/analysis → 500 (166ms)","timestamp":"2026-03-07T10:48:03.863Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:03.868Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:04.112Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:04.113Z"}
+{"level":"info","message":"GET /api/prices/analysis → 500 (247ms)","timestamp":"2026-03-07T10:48:04.114Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:04.390Z"}
+{"level":"info","message":"GET / → 304 (3ms)","timestamp":"2026-03-07T10:48:04.391Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:04.392Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:04.396Z"}
+{"level":"info","message":"GET / → 304 (3ms)","timestamp":"2026-03-07T10:48:04.398Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:04.635Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:04.636Z"}
+{"level":"info","message":"GET /api/prices/analysis → 500 (246ms)","timestamp":"2026-03-07T10:48:04.637Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:04.641Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:04.895Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:04.896Z"}
+{"level":"info","message":"GET /api/prices/analysis → 500 (256ms)","timestamp":"2026-03-07T10:48:04.897Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:06.357Z"}
+{"level":"info","message":"GET / → 304 (3ms)","timestamp":"2026-03-07T10:48:06.358Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:06.360Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:06.364Z"}
+{"level":"info","message":"GET / → 304 (2ms)","timestamp":"2026-03-07T10:48:06.366Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:06.605Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:06.606Z"}
+{"level":"info","message":"GET /api/prices/analysis → 500 (248ms)","timestamp":"2026-03-07T10:48:06.607Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:06.612Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:06.834Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:06.835Z"}
+{"level":"info","message":"GET /api/prices/analysis → 500 (225ms)","timestamp":"2026-03-07T10:48:06.836Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.016Z"}
+{"level":"info","message":"GET / → 304 (3ms)","timestamp":"2026-03-07T10:48:07.017Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.019Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.023Z"}
+{"level":"info","message":"GET / → 304 (2ms)","timestamp":"2026-03-07T10:48:07.025Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.245Z"}
+{"level":"info","message":"GET / → 304 (1ms)","timestamp":"2026-03-07T10:48:07.246Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.247Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.250Z"}
+{"level":"info","message":"GET / → 304 (1ms)","timestamp":"2026-03-07T10:48:07.251Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.260Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:07.261Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.431Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:07.432Z"}
+{"level":"info","message":"GET /api/prices/analysis → 500 (186ms)","timestamp":"2026-03-07T10:48:07.433Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.437Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.672Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:07.674Z"}
+{"level":"info","message":"GET /api/prices/analysis → 500 (238ms)","timestamp":"2026-03-07T10:48:07.674Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.783Z"}
+{"level":"info","message":"GET / → 304 (3ms)","timestamp":"2026-03-07T10:48:07.785Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.786Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.790Z"}
+{"level":"info","message":"GET / → 304 (2ms)","timestamp":"2026-03-07T10:48:07.791Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.927Z"}
+{"level":"info","message":"GET / → 304 (3ms)","timestamp":"2026-03-07T10:48:07.928Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.929Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:07.933Z"}
+{"level":"info","message":"GET / → 304 (3ms)","timestamp":"2026-03-07T10:48:07.934Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.027Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:08.028Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.131Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:08.132Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.144Z"}
+{"level":"info","message":"GET / → 304 (2ms)","timestamp":"2026-03-07T10:48:08.145Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.146Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.149Z"}
+{"level":"info","message":"GET / → 304 (1ms)","timestamp":"2026-03-07T10:48:08.151Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.322Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:08.322Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.348Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.349Z"}
+{"level":"info","message":"GET / → 304 (1ms)","timestamp":"2026-03-07T10:48:08.350Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.355Z"}
+{"level":"info","message":"GET / → 304 (1ms)","timestamp":"2026-03-07T10:48:08.355Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.563Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.564Z"}
+{"level":"info","message":"GET / → 304 (1ms)","timestamp":"2026-03-07T10:48:08.566Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.569Z"}
+{"level":"info","message":"GET / → 304 (1ms)","timestamp":"2026-03-07T10:48:08.570Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.596Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:08.598Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.813Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:08.814Z"}
+{"level":"info","message":"GET /api/prices/analysis → 500 (251ms)","timestamp":"2026-03-07T10:48:08.814Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:08.817Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:48:09.055Z"}
+{"level":"error","message":"Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted","stack":"Error: Could not resolve authentication method. Expected either apiKey or authToken to be set. Or for one of the \"X-Api-Key\" or \"Authorization\" headers to be explicitly omitted\n    at Anthropic.validateHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/index.mjs:66:15)\n    at Anthropic.buildHeaders (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:235:14)\n    at Anthropic.buildRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:211:33)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:267:44)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:48:09.056Z"}
+{"level":"info","message":"GET /api/prices/analysis → 500 (239ms)","timestamp":"2026-03-07T10:48:09.056Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T10:49:00.821Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T10:49:00.822Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:49:07.405Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:49:07.408Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:49:07.578Z"}
+{"level":"info","message":"GET / → 200 (255ms)","timestamp":"2026-03-07T10:49:07.650Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:49:07.657Z"}
+{"level":"info","message":"GET / → 200 (3ms)","timestamp":"2026-03-07T10:49:07.658Z"}
+{"level":"error","message":"401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CYob7wnBeXskZ5J5wZfaC\"}","stack":"Error: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CYob7wnBeXskZ5J5wZfaC\"}\n    at APIError.generate (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/error.mjs:39:20)\n    at Anthropic.makeStatusError (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:256:25)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:299:30)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:49:08.019Z"}
+{"level":"info","message":"GET /api/prices/analysis → 401 (614ms)","timestamp":"2026-03-07T10:49:08.022Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:49:08.028Z"}
+{"level":"info","message":"AI analysis requested for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T10:49:08.286Z"}
+{"level":"error","message":"401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CYob7zSRgu3evYTUagcmJ\"}","stack":"Error: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CYob7zSRgu3evYTUagcmJ\"}\n    at APIError.generate (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/error.mjs:39:20)\n    at Anthropic.makeStatusError (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:256:25)\n    at Anthropic.makeRequest (file:///D:/program/hackathon/pricebot/backend/node_modules/@anthropic-ai/sdk/core.mjs:299:30)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async analyzePrice (file:///D:/program/hackathon/pricebot/backend/src/services/aiService.js:34:20)\n    at async file:///D:/program/hackathon/pricebot/backend/src/routes/prices.js:48:22","timestamp":"2026-03-07T10:49:08.627Z"}
+{"level":"info","message":"GET /api/prices/analysis → 401 (601ms)","timestamp":"2026-03-07T10:49:08.628Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T10:55:41.800Z"}
+{"level":"info","message":"GET / → 200 (243ms)","timestamp":"2026-03-07T10:55:42.042Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T10:59:20.967Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T10:59:20.968Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T10:59:50.355Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T10:59:50.356Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T11:00:01.834Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T11:00:01.837Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T11:00:02.043Z"}
+{"level":"info","message":"GET / → 200 (282ms)","timestamp":"2026-03-07T11:00:02.104Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T11:00:02.110Z"}
+{"level":"info","message":"GET / → 200 (3ms)","timestamp":"2026-03-07T11:00:02.112Z"}
+{"level":"info","message":"GET /analysis → 200 (519ms)","timestamp":"2026-03-07T11:00:02.355Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-07T11:00:02.362Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T11:00:59.398Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T11:00:59.398Z"}
+{"level":"info","message":"GET / → 200 (210ms)","timestamp":"2026-03-07T11:00:59.607Z"}
+{"level":"info","message":"Simulated AI analysis for: \"iphone\"","timestamp":"2026-03-07T11:00:59.638Z"}
+{"level":"info","message":"GET /analysis → 200 (543ms)","timestamp":"2026-03-07T11:00:59.942Z"}
+{"level":"info","message":"Scraping prices for: \"laptop\"","timestamp":"2026-03-07T11:04:51.043Z"}
+{"level":"info","message":"Scraping prices for: \"laptop\"","timestamp":"2026-03-07T11:04:51.044Z"}
+{"level":"info","message":"GET / → 200 (234ms)","timestamp":"2026-03-07T11:04:51.278Z"}
+{"level":"info","message":"Simulated AI analysis for: \"laptop\"","timestamp":"2026-03-07T11:04:51.293Z"}
+{"level":"info","message":"GET /analysis → 200 (558ms)","timestamp":"2026-03-07T11:04:51.603Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T11:05:18.474Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T11:05:18.475Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T11:11:58.539Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T11:11:58.540Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T11:12:09.841Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T11:12:09.843Z"}
+{"level":"info","message":"GET / → 200 (235ms)","timestamp":"2026-03-07T11:12:10.073Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T11:12:10.077Z"}
+{"level":"info","message":"GET / → 200 (2ms)","timestamp":"2026-03-07T11:12:10.078Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T11:12:10.083Z"}
+{"level":"info","message":"GET /analysis → 200 (552ms)","timestamp":"2026-03-07T11:12:10.395Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-07T11:12:10.400Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T11:30:23.724Z"}
+{"level":"info","message":"GET /analysis → 304 (0ms)","timestamp":"2026-03-07T11:30:23.725Z"}
+{"level":"info","message":"GET /analysis → 304 (0ms)","timestamp":"2026-03-07T11:30:23.730Z"}
+{"level":"info","message":"GET / → 200 (241ms)","timestamp":"2026-03-07T11:30:23.965Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T11:30:23.969Z"}
+{"level":"info","message":"GET / → 200 (2ms)","timestamp":"2026-03-07T11:30:23.970Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T11:32:51.119Z"}
+{"level":"info","message":"GET / → 304 (2ms)","timestamp":"2026-03-07T11:32:51.120Z"}
+{"level":"info","message":"GET /analysis → 304 (1ms)","timestamp":"2026-03-07T11:32:51.122Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T11:32:51.125Z"}
+{"level":"info","message":"GET / → 304 (2ms)","timestamp":"2026-03-07T11:32:51.126Z"}
+{"level":"info","message":"GET /analysis → 304 (0ms)","timestamp":"2026-03-07T11:32:51.127Z"}
+{"level":"info","message":"Scraping prices for: \"apple\"","timestamp":"2026-03-07T11:35:48.596Z"}
+{"level":"info","message":"Scraping prices for: \"apple\"","timestamp":"2026-03-07T11:35:48.597Z"}
+{"level":"info","message":"Simulated AI analysis for: \"apple\"","timestamp":"2026-03-07T11:35:48.829Z"}
+{"level":"info","message":"GET / → 200 (251ms)","timestamp":"2026-03-07T11:35:48.846Z"}
+{"level":"info","message":"GET /analysis → 200 (540ms)","timestamp":"2026-03-07T11:35:49.136Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T11:38:40.565Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T11:38:40.566Z"}
+{"level":"info","message":"Simulated AI analysis for: \"iphone\"","timestamp":"2026-03-07T11:38:40.812Z"}
+{"level":"info","message":"GET / → 200 (248ms)","timestamp":"2026-03-07T11:38:40.813Z"}
+{"level":"info","message":"GET /analysis → 200 (576ms)","timestamp":"2026-03-07T11:38:41.141Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T12:58:57.309Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T12:58:57.310Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:00:50.688Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:00:50.691Z"}
+{"level":"info","message":"GET / → 200 (265ms)","timestamp":"2026-03-07T13:00:50.942Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:00:50.946Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:00:50.951Z"}
+{"level":"info","message":"GET / → 200 (3ms)","timestamp":"2026-03-07T13:00:50.952Z"}
+{"level":"info","message":"GET /analysis → 200 (569ms)","timestamp":"2026-03-07T13:00:51.259Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-07T13:00:51.264Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T13:01:07.013Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T13:01:07.014Z"}
+{"level":"info","message":"GET / → 200 (219ms)","timestamp":"2026-03-07T13:01:07.232Z"}
+{"level":"info","message":"Simulated AI analysis for: \"iphone\"","timestamp":"2026-03-07T13:01:07.262Z"}
+{"level":"info","message":"GET /analysis → 200 (551ms)","timestamp":"2026-03-07T13:01:07.565Z"}
+{"level":"info","message":"Scraping prices for: \"tv\"","timestamp":"2026-03-07T13:01:36.205Z"}
+{"level":"info","message":"Scraping prices for: \"tv\"","timestamp":"2026-03-07T13:01:36.207Z"}
+{"level":"info","message":"GET / → 200 (252ms)","timestamp":"2026-03-07T13:01:36.458Z"}
+{"level":"info","message":"Simulated AI analysis for: \"tv\"","timestamp":"2026-03-07T13:01:36.459Z"}
+{"level":"info","message":"GET /analysis → 200 (564ms)","timestamp":"2026-03-07T13:01:36.772Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:01:58.205Z"}
+{"level":"info","message":"GET / → 304 (3ms)","timestamp":"2026-03-07T13:01:58.207Z"}
+{"level":"info","message":"GET /analysis → 304 (1ms)","timestamp":"2026-03-07T13:01:58.210Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:01:58.217Z"}
+{"level":"info","message":"GET / → 304 (2ms)","timestamp":"2026-03-07T13:01:58.219Z"}
+{"level":"info","message":"GET /analysis → 304 (1ms)","timestamp":"2026-03-07T13:01:58.222Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T13:07:58.756Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T13:07:58.757Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:08:03.190Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:08:03.194Z"}
+{"level":"info","message":"GET / → 200 (265ms)","timestamp":"2026-03-07T13:08:03.442Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:08:03.444Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:08:03.447Z"}
+{"level":"info","message":"GET / → 200 (2ms)","timestamp":"2026-03-07T13:08:03.449Z"}
+{"level":"info","message":"GET /analysis → 200 (563ms)","timestamp":"2026-03-07T13:08:03.756Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-07T13:08:03.762Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T13:08:11.035Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T13:08:11.036Z"}
+{"level":"info","message":"Simulated AI analysis for: \"iphone\"","timestamp":"2026-03-07T13:08:11.269Z"}
+{"level":"info","message":"GET / → 200 (253ms)","timestamp":"2026-03-07T13:08:11.287Z"}
+{"level":"info","message":"GET /analysis → 200 (535ms)","timestamp":"2026-03-07T13:08:11.571Z"}
+{"level":"info","message":"Scraping prices for: \"tv\"","timestamp":"2026-03-07T13:08:30.568Z"}
+{"level":"info","message":"Scraping prices for: \"tv\"","timestamp":"2026-03-07T13:08:30.569Z"}
+{"level":"info","message":"Simulated AI analysis for: \"tv\"","timestamp":"2026-03-07T13:08:30.802Z"}
+{"level":"info","message":"GET / → 200 (248ms)","timestamp":"2026-03-07T13:08:30.815Z"}
+{"level":"info","message":"GET /analysis → 200 (543ms)","timestamp":"2026-03-07T13:08:31.113Z"}
+{"level":"info","message":"Scraping prices for: \"laptop\"","timestamp":"2026-03-07T13:10:12.547Z"}
+{"level":"info","message":"Scraping prices for: \"laptop\"","timestamp":"2026-03-07T13:10:12.549Z"}
+{"level":"info","message":"GET / → 200 (241ms)","timestamp":"2026-03-07T13:10:12.787Z"}
+{"level":"info","message":"Simulated AI analysis for: \"laptop\"","timestamp":"2026-03-07T13:10:12.802Z"}
+{"level":"info","message":"GET /analysis → 200 (558ms)","timestamp":"2026-03-07T13:10:13.107Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T13:13:27.679Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T13:13:27.681Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:13:32.360Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:13:32.362Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:13:32.547Z"}
+{"level":"info","message":"GET / → 200 (272ms)","timestamp":"2026-03-07T13:13:32.620Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:13:32.625Z"}
+{"level":"info","message":"GET / → 200 (4ms)","timestamp":"2026-03-07T13:13:32.627Z"}
+{"level":"info","message":"GET /analysis → 200 (501ms)","timestamp":"2026-03-07T13:13:32.862Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-07T13:13:32.867Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T13:14:33.493Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T13:14:33.494Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T13:14:58.598Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T13:14:58.599Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:15:07.929Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:15:07.931Z"}
+{"level":"info","message":"GET / → 200 (236ms)","timestamp":"2026-03-07T13:15:08.154Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:15:08.157Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:15:08.160Z"}
+{"level":"info","message":"GET / → 200 (3ms)","timestamp":"2026-03-07T13:15:08.161Z"}
+{"level":"info","message":"GET /analysis → 200 (543ms)","timestamp":"2026-03-07T13:15:08.474Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-07T13:15:08.479Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T13:15:28.311Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T13:15:28.312Z"}
+{"level":"info","message":"Simulated AI analysis for: \"iphone\"","timestamp":"2026-03-07T13:15:28.511Z"}
+{"level":"info","message":"GET / → 200 (220ms)","timestamp":"2026-03-07T13:15:28.531Z"}
+{"level":"info","message":"GET /analysis → 200 (518ms)","timestamp":"2026-03-07T13:15:28.829Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T13:19:41.487Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T13:19:41.488Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:20:15.527Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:20:15.529Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:20:15.755Z"}
+{"level":"info","message":"GET / → 200 (246ms)","timestamp":"2026-03-07T13:20:15.763Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:20:15.768Z"}
+{"level":"info","message":"GET / → 200 (4ms)","timestamp":"2026-03-07T13:20:15.770Z"}
+{"level":"info","message":"GET /analysis → 200 (542ms)","timestamp":"2026-03-07T13:20:16.071Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-07T13:20:16.076Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T13:31:29.514Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T13:31:29.515Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:31:42.727Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:31:42.729Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:31:42.970Z"}
+{"level":"info","message":"GET / → 200 (261ms)","timestamp":"2026-03-07T13:31:42.978Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:31:42.987Z"}
+{"level":"info","message":"GET / → 200 (4ms)","timestamp":"2026-03-07T13:31:42.989Z"}
+{"level":"info","message":"GET /analysis → 200 (548ms)","timestamp":"2026-03-07T13:31:43.277Z"}
+{"level":"info","message":"GET /analysis → 200 (0ms)","timestamp":"2026-03-07T13:31:43.282Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T13:40:15.271Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T13:40:15.272Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:40:19.264Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:40:19.266Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:40:19.499Z"}
+{"level":"info","message":"GET / → 200 (273ms)","timestamp":"2026-03-07T13:40:19.529Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:40:19.534Z"}
+{"level":"info","message":"GET / → 200 (2ms)","timestamp":"2026-03-07T13:40:19.536Z"}
+{"level":"info","message":"GET /analysis → 200 (558ms)","timestamp":"2026-03-07T13:40:19.824Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-07T13:40:19.828Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T13:42:22.397Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T13:42:22.398Z"}
+{"level":"info","message":"GET / → 200 (259ms)","timestamp":"2026-03-07T13:42:22.655Z"}
+{"level":"info","message":"Simulated AI analysis for: \"iphone\"","timestamp":"2026-03-07T13:42:22.656Z"}
+{"level":"info","message":"GET /analysis → 200 (569ms)","timestamp":"2026-03-07T13:42:22.966Z"}
+{"level":"info","message":"GET /analysis → 304 (1ms)","timestamp":"2026-03-07T13:48:43.318Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:48:43.320Z"}
+{"level":"info","message":"GET /analysis → 304 (1ms)","timestamp":"2026-03-07T13:48:43.323Z"}
+{"level":"info","message":"GET / → 200 (218ms)","timestamp":"2026-03-07T13:48:43.537Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:48:43.540Z"}
+{"level":"info","message":"GET / → 200 (1ms)","timestamp":"2026-03-07T13:48:43.541Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:51:36.065Z"}
+{"level":"info","message":"GET / → 304 (2ms)","timestamp":"2026-03-07T13:51:36.066Z"}
+{"level":"info","message":"GET /analysis → 304 (0ms)","timestamp":"2026-03-07T13:51:36.068Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T13:51:36.070Z"}
+{"level":"info","message":"GET / → 304 (2ms)","timestamp":"2026-03-07T13:51:36.071Z"}
+{"level":"info","message":"GET /analysis → 304 (0ms)","timestamp":"2026-03-07T13:51:36.074Z"}
+{"level":"info","message":"Scraping prices for: \"nokiya\"","timestamp":"2026-03-07T13:51:57.270Z"}
+{"level":"info","message":"Scraping prices for: \"nokiya\"","timestamp":"2026-03-07T13:51:57.270Z"}
+{"level":"info","message":"GET / → 200 (216ms)","timestamp":"2026-03-07T13:51:57.485Z"}
+{"level":"info","message":"Simulated AI analysis for: \"nokiya\"","timestamp":"2026-03-07T13:51:57.518Z"}
+{"level":"info","message":"GET /analysis → 200 (555ms)","timestamp":"2026-03-07T13:51:57.825Z"}
+{"level":"info","message":"Scraping prices for: \"vivo\"","timestamp":"2026-03-07T13:52:20.959Z"}
+{"level":"info","message":"Scraping prices for: \"vivo\"","timestamp":"2026-03-07T13:52:20.960Z"}
+{"level":"info","message":"GET / → 200 (226ms)","timestamp":"2026-03-07T13:52:21.185Z"}
+{"level":"info","message":"Simulated AI analysis for: \"vivo\"","timestamp":"2026-03-07T13:52:21.186Z"}
+{"level":"info","message":"GET /analysis → 200 (536ms)","timestamp":"2026-03-07T13:52:21.497Z"}
+{"level":"info","message":"Scraping prices for: \"vivo  phone\"","timestamp":"2026-03-07T13:52:39.606Z"}
+{"level":"info","message":"Scraping prices for: \"vivo  phone\"","timestamp":"2026-03-07T13:52:39.606Z"}
+{"level":"info","message":"Simulated AI analysis for: \"vivo  phone\"","timestamp":"2026-03-07T13:52:39.835Z"}
+{"level":"info","message":"GET / → 200 (232ms)","timestamp":"2026-03-07T13:52:39.837Z"}
+{"level":"info","message":"GET /analysis → 200 (542ms)","timestamp":"2026-03-07T13:52:40.148Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-07T13:53:19.079Z"}
+{"level":"info","message":"GET /analysis → 200 (0ms)","timestamp":"2026-03-07T13:53:19.080Z"}
+{"level":"info","message":"GET / → 200 (235ms)","timestamp":"2026-03-07T13:53:19.315Z"}
+{"level":"info","message":"Scraping prices for: \"apple\"","timestamp":"2026-03-07T13:55:29.960Z"}
+{"level":"info","message":"Scraping prices for: \"apple\"","timestamp":"2026-03-07T13:55:29.961Z"}
+{"level":"info","message":"Simulated AI analysis for: \"apple\"","timestamp":"2026-03-07T13:55:30.173Z"}
+{"level":"info","message":"GET / → 200 (264ms)","timestamp":"2026-03-07T13:55:30.223Z"}
+{"level":"info","message":"GET /analysis → 200 (568ms)","timestamp":"2026-03-07T13:55:30.528Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T14:28:16.953Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T14:28:16.954Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T14:28:23.515Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T14:28:23.517Z"}
+{"level":"info","message":"GET / → 200 (258ms)","timestamp":"2026-03-07T14:28:23.762Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T14:28:23.763Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-07T14:28:23.787Z"}
+{"level":"info","message":"GET / → 200 (3ms)","timestamp":"2026-03-07T14:28:23.788Z"}
+{"level":"info","message":"GET /analysis → 200 (575ms)","timestamp":"2026-03-07T14:28:24.091Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-07T14:28:24.097Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-07T14:41:00.823Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-07T14:41:00.823Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-08T03:42:59.112Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-08T03:42:59.113Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-08T03:43:07.913Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-08T03:43:07.916Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-08T03:43:08.150Z"}
+{"level":"info","message":"GET / → 200 (284ms)","timestamp":"2026-03-08T03:43:08.195Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-08T03:43:08.200Z"}
+{"level":"info","message":"GET / → 200 (2ms)","timestamp":"2026-03-08T03:43:08.201Z"}
+{"level":"info","message":"GET /analysis → 200 (563ms)","timestamp":"2026-03-08T03:43:08.477Z"}
+{"level":"info","message":"GET /analysis → 200 (0ms)","timestamp":"2026-03-08T03:43:08.482Z"}
+{"level":"info","message":"Scraping prices for: \"umberalla\"","timestamp":"2026-03-08T03:43:41.890Z"}
+{"level":"info","message":"Scraping prices for: \"umberalla\"","timestamp":"2026-03-08T03:43:41.892Z"}
+{"level":"info","message":"GET / → 200 (208ms)","timestamp":"2026-03-08T03:43:42.098Z"}
+{"level":"info","message":"Simulated AI analysis for: \"umberalla\"","timestamp":"2026-03-08T03:43:42.113Z"}
+{"level":"info","message":"GET /analysis → 200 (528ms)","timestamp":"2026-03-08T03:43:42.420Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-08T03:48:00.450Z"}
+{"level":"info","message":"GET / → 304 (3ms)","timestamp":"2026-03-08T03:48:00.451Z"}
+{"level":"info","message":"GET /analysis → 304 (0ms)","timestamp":"2026-03-08T03:48:00.453Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-08T03:48:00.456Z"}
+{"level":"info","message":"GET / → 304 (3ms)","timestamp":"2026-03-08T03:48:00.457Z"}
+{"level":"info","message":"GET /analysis → 304 (1ms)","timestamp":"2026-03-08T03:48:00.460Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-08T03:49:31.315Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-08T03:49:31.316Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-08T12:58:24.726Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-08T12:58:24.727Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-08T12:58:38.311Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-08T12:58:38.317Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-08T12:58:38.549Z"}
+{"level":"info","message":"GET / → 200 (294ms)","timestamp":"2026-03-08T12:58:38.590Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-08T12:58:38.596Z"}
+{"level":"info","message":"GET / → 200 (4ms)","timestamp":"2026-03-08T12:58:38.598Z"}
+{"level":"info","message":"GET /analysis → 200 (585ms)","timestamp":"2026-03-08T12:58:38.898Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-08T12:58:38.903Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-08T13:47:38.288Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-08T13:47:38.288Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-25T18:43:11.249Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-25T18:43:11.250Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-25T18:43:26.964Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-25T18:43:26.967Z"}
+{"level":"info","message":"GET / → 200 (274ms)","timestamp":"2026-03-25T18:43:27.229Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-25T18:43:27.232Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-25T18:43:27.273Z"}
+{"level":"info","message":"GET / → 200 (3ms)","timestamp":"2026-03-25T18:43:27.274Z"}
+{"level":"info","message":"GET /analysis → 200 (613ms)","timestamp":"2026-03-25T18:43:27.579Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-25T18:43:27.584Z"}
+{"level":"info","message":"Scraping prices for: \"iphone15\"","timestamp":"2026-03-25T18:43:40.250Z"}
+{"level":"info","message":"Scraping prices for: \"iphone15\"","timestamp":"2026-03-25T18:43:40.287Z"}
+{"level":"info","message":"GET / → 200 (258ms)","timestamp":"2026-03-25T18:43:40.507Z"}
+{"level":"info","message":"Simulated AI analysis for: \"iphone15\"","timestamp":"2026-03-25T18:43:40.508Z"}
+{"level":"info","message":"GET /analysis → 200 (525ms)","timestamp":"2026-03-25T18:43:40.812Z"}
+{"level":"info","message":"Scraping prices for: \"bag\"","timestamp":"2026-03-25T18:44:37.022Z"}
+{"level":"info","message":"Scraping prices for: \"bag\"","timestamp":"2026-03-25T18:44:37.023Z"}
+{"level":"info","message":"Simulated AI analysis for: \"bag\"","timestamp":"2026-03-25T18:44:37.248Z"}
+{"level":"info","message":"GET / → 200 (242ms)","timestamp":"2026-03-25T18:44:37.264Z"}
+{"level":"info","message":"GET /analysis → 200 (533ms)","timestamp":"2026-03-25T18:44:37.556Z"}
+{"level":"info","message":"Scraping prices for: \"motrola g54\"","timestamp":"2026-03-25T18:46:12.921Z"}
+{"level":"info","message":"Scraping prices for: \"motrola g54\"","timestamp":"2026-03-25T18:46:12.922Z"}
+{"level":"info","message":"Simulated AI analysis for: \"motrola g54\"","timestamp":"2026-03-25T18:46:13.143Z"}
+{"level":"info","message":"GET / → 200 (252ms)","timestamp":"2026-03-25T18:46:13.173Z"}
+{"level":"info","message":"GET /analysis → 200 (529ms)","timestamp":"2026-03-25T18:46:13.452Z"}
+{"level":"info","message":"Scraping prices for: \"sumsung 14\"","timestamp":"2026-03-25T18:46:41.362Z"}
+{"level":"info","message":"Scraping prices for: \"sumsung 14\"","timestamp":"2026-03-25T18:46:41.363Z"}
+{"level":"info","message":"Simulated AI analysis for: \"sumsung 14\"","timestamp":"2026-03-25T18:46:41.604Z"}
+{"level":"info","message":"GET / → 200 (259ms)","timestamp":"2026-03-25T18:46:41.620Z"}
+{"level":"info","message":"GET /analysis → 200 (557ms)","timestamp":"2026-03-25T18:46:41.919Z"}
+{"level":"info","message":"Scraping prices for: \"iphone \\\"","timestamp":"2026-03-25T18:47:03.177Z"}
+{"level":"info","message":"Scraping prices for: \"iphone \\\"","timestamp":"2026-03-25T18:47:03.178Z"}
+{"level":"info","message":"GET / → 200 (165ms)","timestamp":"2026-03-25T18:47:03.341Z"}
+{"level":"info","message":"Simulated AI analysis for: \"iphone \\\"","timestamp":"2026-03-25T18:47:03.429Z"}
+{"level":"info","message":"GET /analysis → 200 (559ms)","timestamp":"2026-03-25T18:47:03.738Z"}
+{"level":"info","message":"Scraping prices for: \"iphone 16\"","timestamp":"2026-03-25T18:47:59.080Z"}
+{"level":"info","message":"Scraping prices for: \"iphone 16\"","timestamp":"2026-03-25T18:47:59.080Z"}
+{"level":"info","message":"GET / → 200 (242ms)","timestamp":"2026-03-25T18:47:59.322Z"}
+{"level":"info","message":"Simulated AI analysis for: \"iphone 16\"","timestamp":"2026-03-25T18:47:59.322Z"}
+{"level":"info","message":"GET /analysis → 200 (590ms)","timestamp":"2026-03-25T18:47:59.671Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-25T18:48:08.191Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-25T18:48:08.192Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-03-26T05:45:06.950Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-03-26T05:45:06.951Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-26T05:45:36.565Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-03-26T05:45:36.568Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-03-26T05:45:36.841Z"}
+{"level":"info","message":"GET / → 200 (307ms)","timestamp":"2026-03-26T05:45:36.865Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-03-26T05:45:36.874Z"}
+{"level":"info","message":"GET / → 200 (4ms)","timestamp":"2026-03-26T05:45:36.878Z"}
+{"level":"info","message":"GET /analysis → 200 (680ms)","timestamp":"2026-03-26T05:45:37.248Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-26T05:45:37.253Z"}
+{"level":"info","message":"Scraping prices for: \"iphone 14\"","timestamp":"2026-03-26T05:45:52.783Z"}
+{"level":"info","message":"Scraping prices for: \"iphone 14\"","timestamp":"2026-03-26T05:45:52.785Z"}
+{"level":"info","message":"GET / → 200 (195ms)","timestamp":"2026-03-26T05:45:52.980Z"}
+{"level":"info","message":"Simulated AI analysis for: \"iphone 14\"","timestamp":"2026-03-26T05:45:53.011Z"}
+{"level":"info","message":"GET /analysis → 200 (532ms)","timestamp":"2026-03-26T05:45:53.314Z"}
+{"level":"debug","message":"Cache HIT for prices: \"iphone 14\"","timestamp":"2026-03-26T05:45:59.583Z"}
+{"level":"info","message":"GET / → 200 (2ms)","timestamp":"2026-03-26T05:45:59.584Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-03-26T05:45:59.586Z"}
+{"level":"info","message":"Scraping prices for: \"iphone 12\"","timestamp":"2026-03-26T05:46:06.806Z"}
+{"level":"info","message":"Scraping prices for: \"iphone 12\"","timestamp":"2026-03-26T05:46:06.807Z"}
+{"level":"info","message":"Simulated AI analysis for: \"iphone 12\"","timestamp":"2026-03-26T05:46:07.034Z"}
+{"level":"info","message":"GET / → 200 (246ms)","timestamp":"2026-03-26T05:46:07.051Z"}
+{"level":"info","message":"GET /analysis → 200 (535ms)","timestamp":"2026-03-26T05:46:07.341Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-26T05:46:24.567Z"}
+{"level":"info","message":"Scraping prices for: \"iphone\"","timestamp":"2026-03-26T05:46:24.568Z"}
+{"level":"info","message":"GET / → 200 (207ms)","timestamp":"2026-03-26T05:46:24.773Z"}
+{"level":"info","message":"Simulated AI analysis for: \"iphone\"","timestamp":"2026-03-26T05:46:24.819Z"}
+{"level":"info","message":"GET /analysis → 200 (554ms)","timestamp":"2026-03-26T05:46:25.121Z"}
+{"level":"info","message":"Scraping prices for: \"tv\"","timestamp":"2026-03-26T05:47:32.350Z"}
+{"level":"info","message":"Scraping prices for: \"tv\"","timestamp":"2026-03-26T05:47:32.351Z"}
+{"level":"info","message":"Simulated AI analysis for: \"tv\"","timestamp":"2026-03-26T05:47:32.585Z"}
+{"level":"info","message":"GET / → 200 (251ms)","timestamp":"2026-03-26T05:47:32.600Z"}
+{"level":"info","message":"GET /analysis → 200 (548ms)","timestamp":"2026-03-26T05:47:32.899Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-04-19T04:31:10.607Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-04-19T04:31:10.609Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-04-19T04:31:35.212Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-04-19T04:31:35.215Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-04-19T04:31:35.437Z"}
+{"level":"info","message":"GET / → 200 (276ms)","timestamp":"2026-04-19T04:31:35.499Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-04-19T04:31:35.504Z"}
+{"level":"info","message":"GET / → 200 (4ms)","timestamp":"2026-04-19T04:31:35.507Z"}
+{"level":"info","message":"GET /analysis → 200 (565ms)","timestamp":"2026-04-19T04:31:35.779Z"}
+{"level":"info","message":"GET /analysis → 200 (2ms)","timestamp":"2026-04-19T04:31:35.786Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-04-19T04:41:42.723Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-04-19T04:41:42.725Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-04-19T04:42:11.669Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-04-19T04:42:11.673Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-04-19T04:42:11.895Z"}
+{"level":"info","message":"GET / → 200 (272ms)","timestamp":"2026-04-19T04:42:11.930Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-04-19T04:42:11.937Z"}
+{"level":"info","message":"GET / → 200 (3ms)","timestamp":"2026-04-19T04:42:11.938Z"}
+{"level":"info","message":"GET /analysis → 200 (557ms)","timestamp":"2026-04-19T04:42:12.229Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-04-19T04:42:12.237Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-04-19T04:44:23.781Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-04-19T04:44:23.782Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-04-19T04:44:28.398Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-04-19T04:44:28.401Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-04-19T04:44:30.392Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-04-19T04:44:30.393Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-04-19T04:44:32.364Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-04-19T04:44:32.365Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-04-19T04:44:43.252Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-04-19T04:44:43.253Z"}
+{"level":"info","message":"POST /register → 201 (15ms)","timestamp":"2026-04-19T04:46:31.639Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-04-19T04:46:32.139Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-04-19T04:46:32.140Z"}
+{"level":"info","message":"POST /login → 200 (13ms)","timestamp":"2026-04-19T04:46:42.375Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-04-19T04:46:42.437Z"}
+{"level":"info","message":"Scraping prices for: \"Sony WH-1000XM5\"","timestamp":"2026-04-19T04:46:42.440Z"}
+{"level":"info","message":"Simulated AI analysis for: \"Sony WH-1000XM5\"","timestamp":"2026-04-19T04:46:42.679Z"}
+{"level":"info","message":"GET / → 200 (271ms)","timestamp":"2026-04-19T04:46:42.705Z"}
+{"level":"debug","message":"Cache HIT for prices: \"Sony WH-1000XM5\"","timestamp":"2026-04-19T04:46:42.710Z"}
+{"level":"info","message":"GET / → 200 (3ms)","timestamp":"2026-04-19T04:46:42.712Z"}
+{"level":"info","message":"GET /analysis → 200 (574ms)","timestamp":"2026-04-19T04:46:43.014Z"}
+{"level":"info","message":"GET /analysis → 200 (1ms)","timestamp":"2026-04-19T04:46:43.020Z"}
+{"level":"info","message":"🚀 PriceHawk API running on http://localhost:3001","timestamp":"2026-04-19T04:50:16.855Z"}
+{"level":"info","message":"Environment: development","timestamp":"2026-04-19T04:50:16.856Z"}
